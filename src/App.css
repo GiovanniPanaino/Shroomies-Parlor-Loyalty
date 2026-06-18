@@ -1,0 +1,382 @@
+.auth-shell,
+.center-screen,
+.client-shell {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.auth-panel,
+.panel,
+.status-panel,
+.voucher-message {
+  background: rgba(22, 20, 29, 0.9);
+  border: 1px solid rgba(154, 255, 120, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.auth-panel,
+.status-panel {
+  max-width: 430px;
+  padding: 28px;
+  width: 100%;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 24px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.topbar h1,
+.auth-panel h1,
+.status-panel h1 {
+  margin: 0;
+}
+
+.eyebrow {
+  color: #9aff78;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.demo-notice {
+  color: #bd7cff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin: 6px 0 0;
+}
+
+.owner-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.panel {
+  padding: 22px;
+}
+
+.panel h2 {
+  font-size: 1.15rem;
+  margin: 0 0 16px;
+}
+
+.form-stack {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  color: #f6f0ff;
+  display: grid;
+  font-weight: 700;
+  gap: 7px;
+}
+
+input {
+  background: #0c0b10;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  color: #ffffff;
+  font: inherit;
+  min-height: 46px;
+  padding: 0 13px;
+  width: 100%;
+}
+
+input:focus {
+  border-color: #9aff78;
+  box-shadow: 0 0 0 3px rgba(154, 255, 120, 0.16);
+  outline: none;
+}
+
+button {
+  background: linear-gradient(135deg, #9aff78, #bd7cff);
+  border: 0;
+  border-radius: 8px;
+  color: #101015;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 900;
+  min-height: 48px;
+  padding: 0 18px;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.ghost-button,
+.signout-chip {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.signout-chip {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+}
+
+.search-row {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr auto auto;
+}
+
+.small-button {
+  min-height: 46px;
+  padding: 0 12px;
+}
+
+.client-table-wrap {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  margin-top: 16px;
+  max-height: 260px;
+  overflow-x: auto;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.muted {
+  color: #bdb5cc;
+}
+
+.client-table {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.client-table th,
+.client-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.client-table th {
+  background: rgba(15, 15, 20, 0.95);
+  color: #9aff78;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.client-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.table-action {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  min-height: 34px;
+  padding: 0 10px;
+}
+
+.table-state {
+  color: #bdb5cc;
+  margin: 0;
+  padding: 14px;
+}
+
+.table-state--error {
+  color: #f1defc;
+}
+
+.alert {
+  background: rgba(189, 124, 255, 0.12);
+  border: 1px solid rgba(189, 124, 255, 0.25);
+  border-radius: 8px;
+  color: #f1defc;
+  margin: 14px 0 0;
+  padding: 12px;
+}
+
+.text-link,
+.qr-box a {
+  color: #9aff78;
+  font-weight: 800;
+}
+
+.qr-empty,
+.qr-box {
+  align-items: center;
+  display: grid;
+  justify-items: center;
+  margin-top: 18px;
+  text-align: center;
+}
+
+.qr-box__code {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.client-shell {
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+}
+
+.loyalty-card-wrapper {
+  margin: 0 auto;
+  max-width: 430px;
+  position: relative;
+  width: 100%;
+}
+
+.loyalty-card-image {
+  border-radius: 8px;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.sticker-slot {
+  align-items: center;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.sticker-slot.debug {
+  background: rgba(0, 255, 120, 0.12);
+  border: 2px dashed rgba(255, 255, 255, 0.8);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+
+.sticker-slot.debug::after {
+  content: attr(data-slot);
+  position: absolute;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+}
+
+.earned-sticker {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.test-count {
+  color: #bdb5cc;
+  font-size: 0.9rem;
+  margin: -6px 0 0;
+}
+
+.progress-text {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 900;
+  margin: 0;
+}
+
+.scan-button {
+  width: min(100%, 430px);
+}
+
+.scanner-overlay {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.78);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 18px;
+  position: fixed;
+  z-index: 20;
+}
+
+.scanner-modal {
+  background: #15131c;
+  border: 1px solid rgba(154, 255, 120, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.48);
+  max-width: 420px;
+  padding: 20px;
+  width: 100%;
+}
+
+.scanner-modal h2 {
+  margin: 0 0 6px;
+}
+
+.scanner-note {
+  color: #9c94aa;
+  font-size: 0.84rem;
+  margin: 6px 0 14px;
+}
+
+.scanner-region {
+  background: #060509;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  min-height: 280px;
+  overflow: hidden;
+}
+
+.scanner-close {
+  margin-top: 14px;
+  width: 100%;
+}
+
+.voucher-message {
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.voucher-message p {
+  color: #9aff78;
+  font-weight: 900;
+  margin: 0 0 6px;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .topbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .owner-grid,
+  .search-row {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .signout-chip {
+    position: static;
+  }
+}
